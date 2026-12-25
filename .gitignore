@@ -1,0 +1,5 @@
+/target
+
+# Local run output (reports include machine paths) and test binaries
+/sandbox-report-*
+/smartscreen-test/

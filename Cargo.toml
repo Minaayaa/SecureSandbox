@@ -1,0 +1,11 @@
+[workspace]
+members = ["crates/sandbox", "crates/probe", "crates/hook", "crates/demo", "crates/gui"]
+resolver = "3"
+
+[profile.release]
+debug = 1
+
+# retour 0.3.1 with one fix so the hook DLL also builds for 32-bit
+# (i686-pc-windows-msvc); see the "Vendored change" note in its macros.rs.
+[patch.crates-io]
+retour = { path = "vendor/retour" }
